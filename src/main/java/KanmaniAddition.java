@@ -1,5 +1,7 @@
 package com.cognizant.javaapp202.mathematics;
 
+import com.cognizant.javaapp202.mathematics. Addition;
+
 public class KanmaniAddition extends Addition{
 	@Override
 	public int add(byte num1, byte num2) {
